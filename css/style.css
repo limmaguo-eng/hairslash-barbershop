@@ -1,0 +1,501 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background:black;
+    color: white;
+    font-size: 16px;
+    font-family:"manrope", sans-serif;
+    line-height:1.5;
+}
+
+a {
+    text-decoration:none;
+    color:inherit;
+
+}
+
+li {
+    list-style: none;
+}
+
+.container {
+    padding: 0 auto;
+    max-width: 1180px;
+    margin: 0 auto;
+}
+
+#navbar {
+    position: fixes;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1000;
+    padding: 20px 0;
+
+}
+
+.nav-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.nav-logo {
+    font-size: 20pxx;
+    font-weight: 800;
+    letter-spcing:0,05em;
+    color: white;
+
+}
+
+.nav-logo span {
+    color: #c8a96a;
+}
+
+.nav-links {
+    display: flex;
+    gap: 36px;
+    align-items: center;
+
+
+}
+
+.nav-links a {
+    font-size:12px;
+    font-weight: 600;
+    text-transform: uppercase;
+    color: #9a9187;
+    transition: color 0.20s;
+}
+
+.nav-links a:hover {
+    color: #c8a96a; 
+}
+
+.btn-booking {
+    background: #c8a96a;
+    color: black !important;
+    padding: 10px 22px;
+    border-radius: 5px;
+    font-weight: 700 !important;
+}
+
+.btn-booking:hover {
+    background-color: #dbbe8a;
+
+}
+
+.hamburger {
+    display:none;
+    flex-direction: column;
+    gap: 5px;
+    cursor: pointer;
+    background: none;
+    border: none;
+    padding : 4px;
+}
+
+.hamburger span {
+    display: block;
+    width: 24px;
+    height: 2px;
+    background: white;
+    transition: transform 0.3s, opacity 03s;
+}
+
+#hero-section {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+    background: black;
+}
+
+.hero-slider{
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+
+}
+
+.hero-slider img{
+    position:absolute;
+    inset: 0;
+    width: 100;
+    height: 100;
+    object-fit: cover;
+    opacity: 0;
+}
+
+.hero-overlay {
+    position: absolute;
+    background: rgba(15,15,15,0.6);
+    z-index: 1;
+    inset: 0;
+
+}
+
+.hero-content{
+    position: relative;
+    z-index: 2;
+    padding: 140px 0 100px;
+
+}
+
+.hero-information{
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 32px;
+}
+
+.hero-information::before{
+    content:"";
+    display: block;
+    width: 40px;
+    height: 1px;
+
+background: #c8a96a;
+}
+
+.hero-information p{
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: .35mm;
+    text-transform: uppercase;
+    color: #c8a96a;
+}
+
+.hero-title{
+    font-family: "cinzet", sans-serif;
+    font-size: 90px;
+    font-weight: 900;
+    line-height: 1;
+    color: white;
+    margin-bottom: 28px;
+}
+
+.hero-title em{
+    font-style: normal;
+    color: #c8a96a;
+    display: block;
+}
+
+.hero-desc{
+    color: #9a9187;
+    font-size: 16px;
+    max-width: 440px;
+    margin-bottom: 44px;
+    line-height: 1.8;
+}
+
+.hero-action{
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+    align-items: center;
+
+}
+
+.btn-primary{
+    color: black;
+    background:  #c8a96a;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    font-family: "wanrope", sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: .1mm;
+    text-transform: uppercase;
+    padding: 16px 36px;
+    border-radius: 2px;
+    border: none;
+    cursor: pointer;
+    transition: background 0.25s, transform 0.2s;
+}
+
+.btn-primary:hover {
+    background: #dbdbdb;
+}
+.btn-outline{
+    color: white;
+    background: transparent;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    font-family: "wanrope",sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: .1em;
+    text-transform: uppercase;
+    padding: 16px 36px;
+    border-radius: 2px;
+    border: 1px solid rgba(245,240,232,32);
+    cursor: pointer;
+    text-decoration: none;
+    transition: background 25s, transform .25s;
+}
+
+.btn-outline:hover {
+color: #c8a96a;
+border-color: #c8a96a;
+}
+
+.hero-statistic {
+    display: flex;
+    gap:48px;
+    margin-top: 72px;
+    padding-top: 40px;
+    border-top: 1px solid rgba(200,169,106,0.25);
+}
+
+.stat-number {
+    font-family: "cinzel, serif";
+    font-size: 36px;
+    font-weight: 700;
+    color: #c8a96a;
+    line-height: 1;
+    margin-bottom: 6px;
+}
+
+.stat-label {
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: .2em;
+    font-weight: 700;
+    color: #9a9187;
+}
+
+/* style about*/
+
+#about-section,
+.services {
+    padding: 100px 0;
+    
+}
+
+.about-grid {
+    display:grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: center;
+
+}
+
+.about-visual {
+    position: relative;
+}
+
+.placeholder {
+    width: 100%;
+    height: 480px;
+    background: linear-gradient(135deg, #282828 0%, #333 100%);
+    border-radius: 2px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.placeholder::before {
+    content:"";
+    position: absolute;
+    inset: 0;
+    background: linear-gradien (
+        180deg,
+        transparent 60%,
+        rgba(17,17,17,0.6) 100%
+    );
+}
+
+.placeholder-badge {
+    position: absolute;
+    bottom: 20px;
+    right: -20px;
+    width: 120px;
+    height: 120px;
+    background: #c8a96a;
+    display: flex;
+    border-radius: 50%;
+    flex-direction: colomn;
+    align-items: center;
+    justify-content: center;
+    z-index: 2;
+}
+
+.badge-number {
+    color: black;
+    font-family: "cinzet", serif;
+    font-weight: 800;
+    font-size: 28px;
+    line-height: 1;
+
+}
+
+.badge-text {
+    color: black;
+    font-size: 10;
+    font-weight: 600;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    text-align: center;
+}
+
+.about-values {
+display: flex;
+margin-top: 40px;
+flex-direction: column;
+gap: 20px;
+}
+
+.value {
+display: flex;
+gap: 16px;
+align-items: flex-start;
+}
+
+.value-icon {
+    width: 36px;
+    height: 36px;
+    border: 1px solid rgba(200,169,106,0.25);
+    border-radius: 50%;
+    align-items: center;
+    justify-content: center;
+    color: #c8a96a;
+    font-size: 16px;
+    margin-top: 2px;
+    flex-shrink: 0;
+    display: flex;
+}
+
+.value-title {
+    font-size: 14px;
+    font-family: "cinzel",serif;
+    font-weight: 600;
+    color: white;
+    margin-bottom: 4px;
+
+}
+
+.value-text {
+    font-size: 14px;
+    color: #9a9187;
+    line-height: 1.6;
+}
+
+/* service */
+.service-header {
+    margin-bottom: 60px;
+}
+
+.service-header.centered {
+    text-align: center;
+}
+
+.service-header.centered .services-submit {
+    margin: 0 auto;
+
+}
+
+.service-label {
+    display: inline-block;
+    font-family: wanrope, san-serif;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: #c8a96a;
+    margin-bottom: 16px;
+}
+
+.service-title {
+    font-family: "cinzel", serif;
+    font-weight: 700;
+    font-size: 44px;
+    line-height: 1.2;
+    color: white;
+    margin-bottom: 16px;
+}
+
+.service-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2px;
+    background: rgba(200,169,106,0.25);
+}
+
+.service-card {
+    background: #282828;
+    padding: 36px 32px;
+    position: relative;
+    cursor: pointer;
+    transition: background 0.3;
+}
+
+.service-card:hover {
+    background: #2f2f2f;
+}
+
+.service-card:hover .service-arrow{
+    opacity: 1;
+    transform: translateX(0);
+}
+
+.service-icon {
+    font-size: 28px;
+    color: #c8a96a;
+    margin-bottom: 20px;
+
+}
+
+.service-name{
+    font-family: "cinzel", serif;
+    font-size: 17px;
+    font-weight: 600;
+    color: white;
+    margin-bottom: 10px;
+}
+
+.service-desc{
+    font-size: 13px;
+    color: #9a9187;
+    line-height: 1.65;
+    margin-bottom: 24px;
+}
+
+.service-footer{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid rgba(200,169,106,0.25);
+    padding-top: 20px;
+}
+
+.service-price{
+    font-family: "cinzel",serif;
+    font-size: 22px;
+    font-weight: 800;
+    color: #c8a96a;
+}
+
+.service-duration{
+    font-size: 12px;
+    color: #9a9187;
+    letter-spacing: 0.08em;
+}
+
+.service-arrow{
+    position: absolute;
+    top: 36px;
+    right: 32px;
+    color: #c8a96a;
+    font-size: 20px;
+    opacity: 0;
+    transform: translateX(-6px);
+    transition: opcaity .25s, transform .25s;
+}
